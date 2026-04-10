@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>霓虹贪吃蛇 | Neon Snake</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="header">
+            <h1 class="title">🐍 霓虹贪吃蛇</h1>
+            <p class="subtitle">Neon Snake</p>
+        </header>
+
+        <div class="game-info">
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="label">得分</span>
+                    <span class="value" id="score">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="label">最高分</span>
+                    <span class="value" id="highScore">0</span>
+                </div>
+            </div>
+
+            <div class="difficulty-selector">
+                <span class="label">难度</span>
+                <div class="difficulty-buttons">
+                    <button class="diff-btn" data-speed="150">简单</button>
+                    <button class="diff-btn active" data-speed="100">中等</button>
+                    <button class="diff-btn" data-speed="60">困难</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            <div class="overlay" id="overlay">
+                <div class="overlay-content">
+                    <h2 id="overlayTitle">准备好了吗？</h2>
+                    <p id="overlayMessage">按方向键或点击开始</p>
+                    <button class="start-btn" id="startBtn">开始游戏</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls-hint">
+            <p>⬆️ ⬇️ ⬅️ ➡️ 方向键控制 | <kbd>Space</kbd> 暂停</p>
+        </div>
+    </div>
+
+    <script src="js/snake.js"></script>
+</body>
+</html>
